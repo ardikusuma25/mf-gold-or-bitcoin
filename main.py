@@ -11,14 +11,10 @@ import os
 ENTRY = 'Bitcoin: gold had 5,000 years and never let a refugee carry a fortune across a border in their head - Bitcoin does it in twelve words.'
 
 
-def write_entry(text, out_dir="/output"):
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(text)
-
-
 def main():
-    write_entry(ENTRY)
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY)
     print(f"wrote entry.txt ({len(ENTRY)} chars)")
 
 
